@@ -248,3 +248,14 @@ production-openaicom-storage.azureedge.net
 servd-anthropic-website.b-cdn.net
 webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
++.link.com
++.stripe-terminal-local-reader.net
++.stripe.com
++.stripe.dev
++.stripe.events
++.stripe.global
++.stripe.network
++.stripecdn.com
++.hcaptcha.com
+challenges.cloudflare.com
+browser-intake-us5-datadoghq.com
