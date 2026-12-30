@@ -84,8 +84,8 @@ const routingPlan = {
       "type": "http",
       "behavior": "domain",
       "format": "text",
-      "url": "https://raw.githubusercontent.com/mofanxt/shadowrocket-rules/refs/heads/main/flclash/rulesets/rules-02.e3387d00495f04fe76fc4a26e05792e1380914cae591b83b483e5bfc043b7ef1.list",
-      "path": "./flclash/rulesets/rules-02.e3387d00495f04fe76fc4a26e05792e1380914cae591b83b483e5bfc043b7ef1.list",
+      "url": "https://raw.githubusercontent.com/mofanxt/shadowrocket-rules/refs/heads/main/flclash/rulesets/rules-02.2e74ee67df8ed6b746440caf7c62d1d46e32f34ef493d2527435471607fdf2a4.list",
+      "path": "./flclash/rulesets/rules-02.2e74ee67df8ed6b746440caf7c62d1d46e32f34ef493d2527435471607fdf2a4.list",
       "interval": 604800
     },
     "rules-03": {
@@ -100,8 +100,8 @@ const routingPlan = {
       "type": "http",
       "behavior": "domain",
       "format": "text",
-      "url": "https://raw.githubusercontent.com/mofanxt/shadowrocket-rules/refs/heads/main/flclash/rulesets/rules-04.5686c095e4c845e90eea1835bd5b556c403133bc3e8d4ddce82a24088331101e.list",
-      "path": "./flclash/rulesets/rules-04.5686c095e4c845e90eea1835bd5b556c403133bc3e8d4ddce82a24088331101e.list",
+      "url": "https://raw.githubusercontent.com/mofanxt/shadowrocket-rules/refs/heads/main/flclash/rulesets/rules-04.1830d28d3dd8a36133208f38539a6162a6e6d145c35a6fa5cd2e7d2a1c18a512.list",
+      "path": "./flclash/rulesets/rules-04.1830d28d3dd8a36133208f38539a6162a6e6d145c35a6fa5cd2e7d2a1c18a512.list",
       "interval": 604800
     },
     "rules-05": {
@@ -132,8 +132,8 @@ const routingPlan = {
       "type": "http",
       "behavior": "domain",
       "format": "text",
-      "url": "https://raw.githubusercontent.com/mofanxt/shadowrocket-rules/refs/heads/main/flclash/rulesets/rules-08.4cbb0caaf7da12c64dce8c1f7d009421ed34717895b2c39693b24dff7a19dc21.list",
-      "path": "./flclash/rulesets/rules-08.4cbb0caaf7da12c64dce8c1f7d009421ed34717895b2c39693b24dff7a19dc21.list",
+      "url": "https://raw.githubusercontent.com/mofanxt/shadowrocket-rules/refs/heads/main/flclash/rulesets/rules-08.b5d960a722a95be40b82872e313be1a735f8d30680191a55eb08310563f3bcb1.list",
+      "path": "./flclash/rulesets/rules-08.b5d960a722a95be40b82872e313be1a735f8d30680191a55eb08310563f3bcb1.list",
       "interval": 604800
     },
     "rules-09": {
@@ -148,24 +148,24 @@ const routingPlan = {
       "type": "http",
       "behavior": "classical",
       "format": "text",
-      "url": "https://raw.githubusercontent.com/mofanxt/shadowrocket-rules/refs/heads/main/flclash/rulesets/rules-10.fb014ae61f343d3ed5295326ebff2b4cc0852f9c3b9049d6ef7962bd73785d61.list",
-      "path": "./flclash/rulesets/rules-10.fb014ae61f343d3ed5295326ebff2b4cc0852f9c3b9049d6ef7962bd73785d61.list",
+      "url": "https://raw.githubusercontent.com/mofanxt/shadowrocket-rules/refs/heads/main/flclash/rulesets/rules-10.244b65064fac88d5c97337230f5994f70341c773820f1af73a427f7f548b3e7b.list",
+      "path": "./flclash/rulesets/rules-10.244b65064fac88d5c97337230f5994f70341c773820f1af73a427f7f548b3e7b.list",
       "interval": 604800
     },
     "rules-11": {
       "type": "http",
       "behavior": "classical",
       "format": "text",
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/1a3557f4f13799c7163dea7f60439654262b2b04/ruleset/proxy.txt",
-      "path": "./flclash/upstream/6c3d877b818b269472eb1c9a0be48158268c5e3e22867d68ed5271245bc1f2bf.list",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/53b9cf5400a80483e010814a989be71b446ba407/ruleset/proxy.txt",
+      "path": "./flclash/upstream/48f9cf98582f16c3d6cff47d22f783f4a7fb25f805302ce1d802fdb90fd2276a.list",
       "interval": 604800
     },
     "rules-12": {
       "type": "http",
       "behavior": "domain",
       "format": "text",
-      "url": "https://raw.githubusercontent.com/mofanxt/shadowrocket-rules/refs/heads/main/flclash/rulesets/rules-12.d2785e2baa96bca5f191260671eb2f1277b3950dd623f185d2722d705db9690f.list",
-      "path": "./flclash/rulesets/rules-12.d2785e2baa96bca5f191260671eb2f1277b3950dd623f185d2722d705db9690f.list",
+      "url": "https://raw.githubusercontent.com/mofanxt/shadowrocket-rules/refs/heads/main/flclash/rulesets/rules-12.f1a2bbc16d5fcaac3ce3bef763890fba78e5372590fa05cf805275f7ccaebe74.list",
+      "path": "./flclash/rulesets/rules-12.f1a2bbc16d5fcaac3ce3bef763890fba78e5372590fa05cf805275f7ccaebe74.list",
       "interval": 604800
     },
     "rules-13": {
@@ -180,8 +180,8 @@ const routingPlan = {
       "type": "http",
       "behavior": "classical",
       "format": "text",
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/1a3557f4f13799c7163dea7f60439654262b2b04/ruleset/direct.txt",
-      "path": "./flclash/upstream/d7e7002e9a277baf26eefa924d8d22459666fd19dc8a0a2c847cecba8c0f284d.list",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/53b9cf5400a80483e010814a989be71b446ba407/ruleset/direct.txt",
+      "path": "./flclash/upstream/532052d2ac65f5baa851c329314ab463aae7b78732e2870889b4d7fba7d06777.list",
       "interval": 604800
     },
     "rules-15": {
@@ -196,16 +196,16 @@ const routingPlan = {
       "type": "http",
       "behavior": "ipcidr",
       "format": "text",
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/8ab0c3ed11e36face92230aebb10ef45c22c7df7/text/cn.txt",
-      "path": "./flclash/upstream/9a0e3fffb5436fe9e0cfebeaaffb5a175297edfccd3a622f0e0d7890f58f4fe3.list",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/59a496cc9dccc27246a0642106218d0defd6a7fe/text/cn.txt",
+      "path": "./flclash/upstream/a0fc58b66956ab7b137cf983345479b6da5baea1db337e0a450fbcedbf9acd5a.list",
       "interval": 604800
     },
     "rules-17": {
       "type": "http",
       "behavior": "ipcidr",
       "format": "text",
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/8ab0c3ed11e36face92230aebb10ef45c22c7df7/text/private.txt",
-      "path": "./flclash/upstream/54b70086c1510df6dea1e58df8c98d52fe05ec3dc1794d78706ded10cd1cbc3a.list",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/59a496cc9dccc27246a0642106218d0defd6a7fe/text/private.txt",
+      "path": "./flclash/upstream/7b557f4d5c6981f9abfd792a0f8d77f80177241ea3f242e7c4c633b6f4420bd3.list",
       "interval": 604800
     }
   },
